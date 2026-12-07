@@ -39,12 +39,15 @@ and
 [Ultra Street Fighter IV](https://github.com/AlxWolfenstein97/omarchy-ultra-street-fighter-iv-theme).
 
 <p align="center">
-  <img src="logo.png" alt="The Stanley Parable Ultra Deluxe wordmark used for unlock / README" width="480" />
+  <img src="logo.png" alt="The Stanley Parable Ultra Deluxe wordmark used for README / branding" width="480" />
 </p>
 
 ![Desktop preview](preview.png)
 
-![Unlock / Plymouth preview](preview-unlock.png)
+**Omarchy 4.6 lock note (the unlock ending was removed)**
+This is the story of a lock screen. It used to have a custom unlock — a handsome logo, a bit of personality, the works. Then Stanley installed Omarchy 4.6, and the custom unlock was simply... gone. On both sides, in fact. In its place: the Omarchy logo everywhere, tinted by the theme, on a theme-tinted background with theme-colored password fields. Stanley stared at it. The narrator stared at Stanley.
+If you update these themes before updating Omarchy itself, the old unlock image may linger like an ending you were never supposed to find — it clears up once your box is updated. Stock themes keep theirs until the system package updates too.
+
 
 ## Install
 
@@ -82,13 +85,16 @@ cp ~/.config/omarchy/themes/stanley-parable/screensaver.txt ~/.config/omarchy/br
 Cycle wallpapers with `omarchy theme bg next`. There are sixteen. Stanley will
 not choose for you. That would defeat the point.
 
+
+**Background intros (4.5, now documented) + loops (4.6)**
+Every wallpaper has a matching intro clip in `backgrounds/intros/<wallpaper-stem>.mp4` (same filename as the wallpaper). Intros are a 4.5 Omarchy feature: in 4.5 they played on theme switch; in 4.6 they also play when switching wallpapers within the same theme. Loops are a 4.6 option — optional looping video wallpapers go in `backgrounds/loops/` (none bundled here by default, unless noted later).
+*Taste note:* I run these themes daily anyway, so intros were a good two-birds-one-stone excuse to actually use the feature. They were stitched together with a small ffmpeg/scripted generator pass. I’m mostly blind, so they look cool to me — but “mostly blind person + video generation” means a well-sighted person might fairly call them trash. If that’s you: fork/retune, swap in your own, or just turn intros off (`omarchy theme bg intro disable`).
 ## What’s in the pack
 
 | Asset | Role |
 |-------|------|
 | `colors.toml` | Palette (the real theme) |
 | `backgrounds/` | HUD-less / logo-free wallpapers |
-| `unlock.png` / `preview-unlock.png` | Plymouth unlock + picker mockup |
 | `preview.png` | Theme switcher preview |
 | `icon.txt` / `logo.txt` (+ `about.txt` / `screensaver.txt`) | About & screensaver **ASCII** branding |
 | `icon.png` / `logo.png` | Same marks as images (README + optional “Set From Image”) |
@@ -121,7 +127,6 @@ wordmark plus a Narrator status panel (no empty lines). About / icon is the
 
 ### Unlock
 
-Appearance → Unlock → pick this theme (`unlock.png` / `preview-unlock.png`).
 The password prompt waits below the Ultra Deluxe foil. Stanley enters four
 dots. Or he doesn’t. The Narrator continues either way.
 
@@ -222,7 +227,7 @@ pretend he preferred your fork all along.
 - Steam store shots (office 427, red carpet room, warehouse lift, corridor,
   adventure line, gothic portal) were checked for HUD and title overlays before
   shipping.
-- Press-kit / Steam Ultra Deluxe wordmark supplies `unlock.png` / `logo.png` /
+- Press-kit / Steam Ultra Deluxe wordmark supplies `logo.png` /
   Plymouth preview.
 - No existing Omarchy, Windows ExpoThemes, or portable Linux desktop pack was
   usable as a direct port.
