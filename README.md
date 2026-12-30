@@ -11,7 +11,7 @@ And then he got bored.
 Back in his office, with nothing left to disobey, Stanley discovered this *Hypr*
 thing. Tiling windows. Quite productively, I might add — though I remain
 unconvinced he understood any of it. Still: we made a theme based on our
-adventures. **Ultra Deluxe foil gold → adventure-line yellow** on an office
+adventures. **adventure-line yellow → paper white** on an office
 void. Same dual-accent border trick as Asphalt, HEV, Galuga, CS, Cyber Shadow, Doom 2016, Eternal, Caged, KI, Rising, SF6, T2D & USFIV —
 different building. Different doors. Same narrator.
 
@@ -56,11 +56,11 @@ Coming back to it later? Pick **The Stanley Parable: Ultra Deluxe** in **Appeara
 **Appearance > Background**, or `omarchy theme bg next`.
 
 Each wallpaper but the last starts with a short intro clip: the picture
-brightens in from dark and drifts into place. The first one also has a slow
-loop. I'm mostly blind, so they look
-cool to me, but a well-sighted person might fairly call them trash. If that's
-you: swap in your own, or turn intros off with
-`omarchy theme bg intro disable`.
+brightens in from dark and settles into place. The first one also has a calm
+loop, where the picture stays still and its lights slowly breathe.
+I'm mostly blind, so they look cool to me, but a well-sighted person might
+fairly call them trash. If that's you: swap in your own, or turn intros off
+with `omarchy theme bg intro disable`.
 
 **The last wall** is the same OMARCHY wordmark wall Omarchy's own stock themes
 ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
@@ -132,12 +132,6 @@ omarchy plugin add https://github.com/AlxWolfenstein97/omaweb.git --enable --yes
 ```
 
 Each plugin's README covers installing and removing it on its own.
-
-Someone else's plugin, gladly:
-
-- **[OMCP](https://github.com/btsouth/omarchy-omcp):** an MCP desktop bridge
-  that lets an AI agent switch themes, arrange windows and take screenshots,
-  which is how this theme gets checked and shot.
 
 Browse more on the [Omarchy plugin marketplace](https://plugins.omarchy.org/),
 or see [just mine](https://plugins.omarchy.org/?author=AlxWolfenstein97#catalog), hearts and all.
@@ -220,6 +214,30 @@ Intros live in `backgrounds/intros/<wallpaper-stem>.mp4` and play when you
 switch to the theme or to that wallpaper. The loop lives in
 `backgrounds/loops/<wallpaper-stem>.mp4` and plays after the intro (not on
 battery, with animations off, or in a virtual machine).
+
+### Where the colors come from
+
+The main ones are measured on the game's own screenshots, menus and HUD
+where there is one:
+
+| Color | Where it's from |
+|-------|-----------------|
+| `accent`, `yellow` `#DAD11D` | The Stanley Parable Adventure Line™, as measured on the carpet |
+| `red` `#F05B52` | The red signs (`#E00200`), softened to read as text |
+| `background` `#161A22` | From the first version |
+
+The rest is tuned to sit with those and stay readable.
+
+### The clips and wallpapers
+
+No health bars, scores or menus in any wallpaper: that's the rule for this
+whole series. Where each one is from is in the
+[credits](#credits--legal-ish).
+
+A small script of mine renders the clips. An intro ends on the exact
+wallpaper, so nothing jumps when it stops, and a loop starts and ends on it
+too. In the loop the picture itself never moves, only light does. Omarchy's own
+Catppuccin clips set the bar for calm.
 
 </details>
 

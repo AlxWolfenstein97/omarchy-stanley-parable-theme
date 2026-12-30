@@ -1,9 +1,9 @@
 mode = "dark"
 
-# Ultra Deluxe pack — foil gold wordmark + adventure-line yellow on office void.
+# Ultra Deluxe pack — adventure-line yellow + paper white on office void.
 # Loud accent for Limine / borders; pastel ANSI + lifted darker_background
 # for OmaVT/TTY (same slot split as Doom Eternal / Asphalt / HEV / Caged / KI / MGR).
-accent = "#E8B838"
+accent = "#DAD11D"
 selection = "#483D29"
 muted = "#6A6458"
 
@@ -17,11 +17,11 @@ dark_foreground = "#7A7468"
 light_foreground = "#C8C2B4"
 bright_foreground = "#F8F4E8"
 
-hyprland_active_border = "rgba(E8B838ee) rgba(F5F0E0ee) 45deg"
+hyprland_active_border = "rgba(DAD11Dee) rgba(F5F0E0ee) 45deg"
 hyprland_inactive_border = "rgba(3D495Faa)"
 
-red = "#E46E67"
-yellow = "#F5DE7B"
+red = "#F05B52"
+yellow = "#DAD11D"
 orange = "#ECA05E"
 green = "#82CA89"
 cyan = "#80BECF"
@@ -29,8 +29,8 @@ blue = "#70A4DA"
 magenta = "#D894C1"
 brown = "#8A6840"
 
-bright_red = "#EF8F88"
-bright_yellow = "#F8E894"
+bright_red = "#F4867F"
+bright_yellow = "#E8E26B"
 bright_green = "#A0DAA8"
 bright_cyan = "#A0D2DF"
 bright_blue = "#94B7E6"
