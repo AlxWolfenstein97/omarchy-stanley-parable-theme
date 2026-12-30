@@ -55,6 +55,26 @@ Coming back to it later? Pick **The Stanley Parable: Ultra Deluxe** in **Appeara
 17 wallpapers come with the theme. Flip through them with
 **Appearance > Background**, or `omarchy theme bg next`.
 
+| # | Wallpaper |
+|---|---|
+| 0 | The room with the two doors |
+| 1 | Office 427 |
+| 2 | Papers all over a dark office |
+| 3 | The Adventure Line, wandering off |
+| 4 | The empty office |
+| 5 | The warehouse lift |
+| 6 | A round room with a red carpet |
+| 7 | The pink memory hall |
+| 8 | A leaning house in the desert |
+| 9 | Two chairs in orange fog |
+| a | A stage behind red curtains |
+| b | A great many buckets |
+| c | Buckets in a cave painting |
+| d | A gothic door full of light |
+| e | A walkway to a white door |
+| f | Stairs in red light |
+| last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
+
 Each wallpaper but the last starts with a short intro clip: the picture
 brightens in from dark and settles into place. The first one also has a calm
 loop, where the picture stays still and its lights slowly breathe.
@@ -65,8 +85,9 @@ with `omarchy theme bg intro disable`.
 **The last wall** is the same OMARCHY wordmark wall Omarchy's own stock themes
 ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
 `accent`, centered on `background`, at the same size and position. It's here
-for anyone who'd rather have plain colors that match the theme. It stays
-completely still: no intro, no loop.
+for anyone who'd rather have plain colors that match the theme. When you
+switch to it, a glance of light crosses the letters once, like on Omarchy's
+About screen. After that it stays completely still.
 
 ## There's more
 
@@ -191,7 +212,7 @@ palette of the Noctalia shell, where the itch to theme everything started.
 | `colors.toml` | The palette: the theme itself |
 | `keyboard.rgb` | Keyboard backlight color |
 | `backgrounds/` | Wallpapers |
-| `backgrounds/intros/` | One intro clip per wallpaper, named after it (all but the wordmark) |
+| `backgrounds/intros/` | One intro clip per wallpaper, named after it |
 | `backgrounds/loops/` | The looping clip for the first wallpaper |
 | `preview.png` | The picture in Omarchy's theme picker |
 | `icon.txt` / `logo.txt`, `about.txt` / `screensaver.txt` | About and screensaver text art |
