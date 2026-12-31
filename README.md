@@ -73,6 +73,7 @@ Coming back to it later? Pick **The Stanley Parable: Ultra Deluxe** in **Appeara
 | d | A gothic door full of light |
 | e | A walkway to a white door |
 | f | Stairs in red light |
+| logo | `omarchy-styled.webp`: the OMARCHY wordmark above the wandering yellow line |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
 Each wallpaper but the last starts with a short intro clip: a door opens in
